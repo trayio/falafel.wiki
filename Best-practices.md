@@ -20,3 +20,10 @@ This is used to generate the `help` property in `connectors.json`. It's parsed a
 
 The goal of this property is to guide the user to understand what the connector does, how it works, and how to get started using it. 
 
+## All connector operations should have a `description`
+
+That explains what the operation does.
+
+## All connector operation properties should have a `description`
+
+That explains what the property is & does.
